@@ -4,7 +4,7 @@
 
 [1. Introduction.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#1-introduction)
 
-[2. User interface.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#2-user-interface)
+[2. User interface.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#2-user-interface)
 
 [3. Navigation menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#3-navigation-menu)
 
