@@ -14,7 +14,7 @@
 
 [6. Store, change & recall numbers.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#6-store-change--recall-numbers)
 
-[7. Do advanced math.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#7-do-advanced-math)
+[7. Do advanced math.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#7-do-advanced-math)
 
 [8. Appendix: Symbols table.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#8-appendix-symbols-table)
 
