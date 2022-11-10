@@ -1,4 +1,4 @@
-# Windows 10 Calculator application user manual
+# Windows 10 Calculator application user manual.
 
 ## Contents:
 
