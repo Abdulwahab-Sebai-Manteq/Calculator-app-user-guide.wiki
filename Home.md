@@ -1,5 +1,24 @@
 # Windows 10 Calculator application user manual
-## 1.Introduction:
+
+## Contents:
+
+[1. Introduction.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#1introduction)
+
+[2. User interface.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#2-user-interface)
+
+[3. Navigation menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#3-navigation-menu)
+
+[4. History menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#4-history-menu)
+
+[5. Keep on top feature.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#5-keep-on-top-feature)
+
+[6. Store, change & recall numbers.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#6-store-change--recall-numbers)
+
+[7. Do advanced math.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#7-do-advanced-math)
+
+[8. Appendix: Symbols table.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#8-appendix-symbols-table)
+
+## 1. Introduction:
 
 The Windows 10 **Calculator** application is a desktop calculator that includes standard, scientific, graphing, programmer, and date calculation modes.
 
