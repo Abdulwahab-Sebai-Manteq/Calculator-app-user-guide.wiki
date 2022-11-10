@@ -108,8 +108,8 @@ _**NOTE:**_ “For more information about mathematical symbols and functions in 
 |log | Log | LOG   is the base-10 logarithm|
 |deg | Degree | This button turns on angle mode so that when you enter a   number it assumes it's in degrees.|
 |√ | Square root | Will find the square root   of any number. For instance, the square root of 9 is 3 or the square root of   5 is 2.236068|
-|x2 | To the second power. | Performs the function on the number entered. Example: 52 =   25.|
-|x3 | To the third power. | Performs the function on   the number entered. Example: 53 = 125.|
+|x2 | To the second power. | Performs the function on the number entered. Example: 5^2 =   25.|
+|x3 | To the third power. | Performs the function on   the number entered. Example: 5^3 = 125.|
 |^ | Caret | Exponent|
 |exp | Natural exponential   function |  
 |Rnd | Random number. | Will produce a random number between 0 and 1.|
