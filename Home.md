@@ -8,7 +8,7 @@
 
 [3. Navigation menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#3-navigation-menu)
 
-[4. History menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#4-history-menu)
+[4. History menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#4-history-menu)
 
 [5. Keep on top feature.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#5-keep-on-top-feature)
 
