@@ -2,7 +2,7 @@
 
 ## Contents:
 
-[1. Introduction.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#1introduction)
+[1. Introduction.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#1-introduction)
 
 [2. User interface.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#2-user-interface)
 
