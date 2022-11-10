@@ -16,7 +16,7 @@
 
 [7. Do advanced math.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#7-do-advanced-math)
 
-[8. Appendix: Symbols table.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#8-appendix-symbols-table)
+[8. Appendix: Symbols table.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#8-appendix-symbols-table)
 
 ## 1. Introduction:
 
