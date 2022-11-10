@@ -12,7 +12,7 @@
 
 [5. Keep on top feature.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#5-keep-on-top-feature)
 
-[6. Store, change & recall numbers.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#6-store-change--recall-numbers)
+[6. Store, change & recall numbers.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#6-store-change--recall-numbers)
 
 [7. Do advanced math.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#7-do-advanced-math)
 
