@@ -10,7 +10,7 @@
 
 [4. History menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#4-history-menu)
 
-[5. Keep on top feature.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#5-keep-on-top-feature)
+[5. Keep on top feature.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#5-keep-on-top-feature)
 
 [6. Store, change & recall numbers.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki/Home/_edit#6-store-change--recall-numbers)
 
