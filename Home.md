@@ -84,7 +84,7 @@ The scientific mode is typically used for more complex mathematical functions su
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="user-interface-image" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/6.png" alt="user-interface-image" width="200" height="300">
 
-_**NOTE:**_ “For more information about mathematical symbols and functions in the Calculator check 8. Appendix: Symbols table section below.”
+_**NOTE:**_ “For more information about mathematical symbols and functions in the **Calculator** check **8. Appendix: Symbols table** section below.”
 
 ## 8. Appendix: Symbols table:
 
