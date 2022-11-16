@@ -56,7 +56,12 @@ There are many standard and professional functions available for both calculatio
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="navigation-menu-image-2" width="200" height="300">
 
 ## 4. History menu:
-To find a list of your past equations and results: at the top of the **Calculator**, click the **History** button, and you can scroll to view your previous calculations.
+
+It contains all your previous calculations and entries, Clicking on one of them will bring it back to the main screen again.
+
+#### How to open the History menu?
+
+To open the History menu, in the upper right corner of the home screen, click the **History** button and you will find a list of all your past equations and results, scroll down to display the complete history of your previous calculation.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/4.png" alt="history-menu-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/3.png" alt="history-menu-image-2" width="200" height="300">
