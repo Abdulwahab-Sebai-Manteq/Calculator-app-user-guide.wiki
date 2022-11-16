@@ -45,7 +45,7 @@ The Home **Calculator** screen is simple and user-friendly, it gives access to a
 
 ## 3. Navigation menu:
 
-It contains all the basic and advanced application moods and functions, such as standard, scientific, graphing, programmer, and date calculation moods, in addition to the converter functions.
+It contains all the basic and advanced application modes and functions, such as standard, scientific, graphing, programmer, and date calculation modes, in addition to the converter functions.
 
 #### How to open the navigation menu?
 
@@ -67,12 +67,18 @@ To open the History menu, in the upper right corner of the home screen, click th
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/3.png" alt="history-menu-image-2" width="200" height="300">
 
 ## 5. Keep on top feature:
+
 Sometimes, you may also want to keep the **Calculator** on top of other applications so that you don’t have to switch back and forth between applications and the **Calculator** again and again.
 
-This feature will help you to put the Calculator always on top of other opened tools or applications.
-* To enable this feature in **Standard** mode: click the **keep on top** button, to get back to the normal view Click the **Back to full view** button.
+#### Why is **Keep on top** feature so handy and useful?
 
-**_NOTE:_** “This feature works only in Standard mode”
+Because this feature will help you to put the **Calculator** always on top of other opened tools and applications, this way you no longer need to switch between applications and the **calculator** again.
+
+#### How to enable or disable Keep on top feature?
+
+To enable **Keep on top** feature in **Standard** mode click the **keep on top** button, for disable **Keep on top** feature Click the **Back to full view** button to get back to the normal view.
+
+**_NOTE:_** “This feature works only in **Standard** mode”
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/5.png" alt="keep-on-top-feature-image-1" width="200" height="300">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/11.png" alt="keep-on-top-feature-image-2" width="200" height="200" align="top">
