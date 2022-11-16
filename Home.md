@@ -1,4 +1,4 @@
-# Windows 10 Calculator application User's Manual.
+# Windows 10 Calculator application User Guide.
 
 ## Contents:
 
@@ -20,12 +20,22 @@
 
 ## 1. Introduction:
 
-The Windows 10 **Calculator** application is a desktop calculator that includes standard, scientific, graphing, programmer, and date calculation modes.
+#### Overview:
 
-It provides both simple and advanced mathematical functions in one App with a beautifully crafted interface.
+The purpose of this guide is to make the user familiar with the **Calculator** user interface, and provide instructions for using the basic functions of the application.
 
-* Perform basic calculations such as addition, subtraction, multiplication, and division.
-* Perform scientific operations such as trigonometric, logarithmic, and exponential functions.
+#### What is **Calculator**?
+
+**Calculator** is a desktop calculator application for Windows 10, includes standard, scientific, graphing, programmer, and date calculation modes.
+
+#### Why is **Calculator** so useful?
+
+Because it provides both simple and advanced mathematical functions in one App with a beautifully crafted interface.
+
+#### What **Calculator** can do?
+
+* It can perform basic calculations such as addition, subtraction, multiplication and division.
+* Also able to perform scientific operations such as trigonometric, logarithmic and exponential functions.
 * Can also be used for currency conversion, length measurement, area calculation, time conversion, etc.
 ## 2. User interface:
 
