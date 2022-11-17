@@ -113,7 +113,7 @@ The **Scientific** mode is generally used for more advanced mathematical funct
 
 #### How to use the **Scientific** mode?
 
-To use the **Scientific** mode, open the navigation menu, and from the **Calculator** list select **Scientific**.
+To use the **Scientific** mode, open the [Navigation menu](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-open-the-navigation-menu), and from the **Calculator** list select **Scientific**.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="do-advanced-math-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/6.png" alt="do-advanced-math-image-2" width="200" height="300">
