@@ -22,24 +22,24 @@
 
 #### Overview:
 
-The purpose of this guide is to make the user familiar with the **Calculator** user interface, and provide instructions for using the basic functions of the application.
+The purpose of this guide is to introduce the user to **Calculator's** user interface and offer instructions for using the program's basic features.
 
 #### What is **Calculator**?
 
-**Calculator** is a desktop calculator application for Windows 10, which includes standard, scientific, graphing, programmer, and date calculation modes.
+**Calculator** is a desktop calculator application for Windows 10 that includes standard, scientific, graphing, programmer, and date calculation modes.
 
 #### Why is **Calculator** so useful?
 
-Because it provides both simple and advanced mathematical functions and a lot of useful tools in one App with a beautifully crafted interface.
+Because it offers both basic and complex mathematical operations, a wide variety of practical tools, and a beautifully designed user interface all in one application.
 
 #### What **Calculator** can do?
 
-* It can perform basic calculations such as addition, subtraction, multiplication, and division.
+* It is able to perform basic calculations like addition, subtraction, multiplication, and division.
 * Also able to perform scientific operations such as trigonometric, logarithmic, and exponential functions.
 * Can also be used for currency conversion, length measurement, area calculation, time conversion, etc.
 ## 2. User interface:
 
-The Home **Calculator** screen is simple and user-friendly, it gives access to all functions easily, with large (suitable for touch screens) buttons for the Numpad.
+The Home **Calculator** screen is simple and user-friendly; it gives access to all functions easily with large (ideal for touch screens) buttons for the Numpad.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/10.png" alt="user-interface-image" width="200" height="300">
 
@@ -49,26 +49,25 @@ It contains all the basic and advanced application modes and functions, such as 
 
 #### How to open the navigation menu?
 
-To open the navigation menu in the upper left corner of the home screen, click the **Open Navigation** button, you can scroll to view all the calculator and converter lists,
-There are many standard and professional functions available for both calculations and unit conversion features.
+To open the navigation menu in the upper left corner of the home screen, click the **Open Navigation** button, you can scroll down to view all the calculator and converter lists. Many standard and professional functions are available for both calculations and unit conversion features.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/1.png" alt="navigation-menu-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="navigation-menu-image-2" width="200" height="300">
 
 ## 4. History menu:
 
-It contains all your previous calculations and entries, Clicking on one of them will bring it back to the main screen again.
+It contains all your previous calculations and entries, clicking on one of them will bring it back to the main screen again.
 
 #### How to open the History menu?
 
-To open the History menu, in the upper right corner of the home screen, click the **History** button and you will find a list of all your past equations and results, scroll down to display the complete history of your previous calculation.
+To open the History menu, in the upper right corner of the home screen, click the **History** button, you will get a list of all your previous equations and results; scroll down to see the full history of your prior calculation.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/4.png" alt="history-menu-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/3.png" alt="history-menu-image-2" width="200" height="300">
 
 ## 5. Keep on top feature:
 
-Sometimes, you may also want to keep the **Calculator** on top of other applications so that you don’t have to switch back and forth between applications and the **Calculator** again and again.
+Sometimes you may wish to put the **Calculator** on top of other programs to avoid switching back and forth between them and the **Calculator**, for this reason we added the **keep on top** feature.
 
 #### Why is **Keep on top** feature so handy and useful?
 
@@ -85,13 +84,16 @@ To enable **Keep on top** feature in **Standard** mode click the **keep on top**
 
 ## 6. Store, change & recall numbers:
 
-**1. store number:**
+The **calculator** comes with a memory feature, You can use it to store a number, adding to or subtracting from a stored number.
 
-On the display or a result from your previous calculation list, click the **MS** button to store the number.
+#### How to store a number?
 
-**2. Add to or subtract from a stored number:**
+To store a number on the display or a result from your previous calculation list click the **MS** button to store the number.
 
-On the display or a result from your previous calculation list,
+#### How to add to or subtract from a previously saved number?
+
+On the display or a result from your previous calculation list.
+
 * To add the new number to the stored number, click the **M+** button.
 * To subtract the new number from the stored number, click the **M-** button.
 
