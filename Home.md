@@ -49,7 +49,7 @@ It contains all the basic and advanced application modes and functions, such as 
 
 #### How to open the navigation menu?
 
-To open the navigation menu in the upper left corner of the home screen, click the **Open Navigation** button, you can scroll down to view all the calculator and converter lists. Many standard and professional functions are available for both calculations and unit conversion features.
+To open the navigation menu in the upper left corner of the home screen, click the **Open Navigation** button, you can scroll down to view all the calculator and converter lists, many standard and professional functions are available for both calculations and unit conversion features.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/1.png" alt="navigation-menu-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="navigation-menu-image-2" width="200" height="300">
