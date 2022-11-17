@@ -11,17 +11,30 @@
 
 > [What Calculator can do?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#what-calculator-can-do)
 
-[2. User interface.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#2-user-interface)
+[2. User interface:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#2-user-interface)
 
-[3. Navigation menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#3-navigation-menu)
+[3. Navigation menu:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#3-navigation-menu)
+> [How to open the navigation menu?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-open-the-navigation-menu)
 
-[4. History menu.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#4-history-menu)
+[4. History menu:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#4-history-menu)
+> [How to open the History menu?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-open-the-history-menu)
 
-[5. Keep on top feature.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#5-keep-on-top-feature)
+[5. Keep on top feature:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#5-keep-on-top-feature)
+> [Why is Keep on top feature so handy and useful?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#why-is-keep-on-top-feature-so-handy-and-useful)
 
-[6. Store, change & recall numbers.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#6-store-change--recall-numbers)
+> [How to enable or disable Keep on top feature?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-enable-or-disable-keep-on-top-feature)
 
-[7. Do advanced math.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#7-do-advanced-math)
+[6. Store, change & recall numbers:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#6-store-change--recall-numbers)
+> [How to store a number?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-store-a-number)
+
+> [How to add to or subtract from a previously saved number?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-add-to-or-subtract-from-a-previously-saved-number)
+
+> [How can I display the stored number with any changes?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-can-i-display-the-stored-number-with-any-changes)
+
+[7. Do advanced math:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#7-do-advanced-math)
+> [What is the Scientific mode used for?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#what-is-the-scientific-mode-used-for)
+
+> [How to use the Scientific mode?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-use-the-scientific-mode)
 
 [8. Appendix: Symbols table.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#8-appendix-symbols-table)
 
