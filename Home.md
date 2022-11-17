@@ -2,7 +2,14 @@
 
 ## Contents:
 
-[1. Introduction.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#1-introduction)
+[1. Introduction:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#1-introduction)
+> [Overview:](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#overview)
+
+> [What is Calculator?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#what-is-calculator)
+
+> [Why is Calculator so useful?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#why-is-calculator-so-useful)
+
+> [What Calculator can do?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#what-calculator-can-do)
 
 [2. User interface.](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#2-user-interface)
 
