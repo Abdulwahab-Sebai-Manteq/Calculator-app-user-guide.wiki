@@ -118,9 +118,11 @@ To use the **Scientific** mode, open the [Navigation menu](https://github.com/Ab
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="do-advanced-math-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/6.png" alt="do-advanced-math-image-2" width="200" height="300">
 
-_**NOTE:**_ “To learn more about mathematical symbols and functions in the **Calculator**, check [8.Appendix: Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#8-appendix-symbols-table) section below.”
+_**NOTE:**_ “To learn more about mathematical symbols and functions in the **Calculator**, check [Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#8-appendix-symbols-table) section below.”
 
-## 8. Appendix: Symbols table:
+## 8. Appendix: Symbols table.
+
+This table displays a list of basic mathematical symbols and functions with brief descriptions.
 
 | Symbol | Name | Description |
 --- | --- | ---
