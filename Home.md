@@ -88,26 +88,32 @@ The **calculator** comes with a memory feature, You can use it to store a number
 
 #### How to store a number?
 
-To store a number on the display or a result from your previous calculation list click the **MS** button to store the number.
+To store a number (on the display or a result from your previous calculation list), click the **MS** button to store the number.
 
 #### How to add to or subtract from a previously saved number?
 
-On the display or a result from your previous calculation list.
+To add to or subtract a number (on the display or a result from your previous calculation list) from the previously stored number:
 
 * To add the new number to the stored number, click the **M+** button.
 * To subtract the new number from the stored number, click the **M-** button.
 
-**3. Show the stored number with any changes:**
+#### How can I display the stored number with any changes?
 
-click **MR** button.
+To display the most recently stored number, click the **MR** button.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/7.png" alt="store-change-recall-numbers-image" width="200" height="300">
 
 ## 7. Do advanced math:
 
-The scientific mode is typically used for more complex mathematical functions such as trigonometry, exponents, and logarithms. 
+For more advanced mathematical operations, the **calculator** comes with a **Scientific**mode.
 
-* To use **Scientific** mode: click the **open Navigation** button to open the **Navigation menu**, then select **Scientific**.
+#### What is the **Scientific** mode used for?
+
+The **Scientific** mode is generally used for more advanced mathematical functions such as trigonometry, exponents, and logarithms.
+
+#### How to use the **Scientific** mode?
+
+To use the **Scientific** mode, open the navigation menu, and from the **Calculator** list select **Scientific**.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="do-advanced-math-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/6.png" alt="do-advanced-math-image-2" width="200" height="300">
