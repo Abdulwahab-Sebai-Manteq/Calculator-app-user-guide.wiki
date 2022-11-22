@@ -40,6 +40,9 @@
 
 ## Introduction
 
+Welcome to the Windows 10 **Calculator** application user guide.
+This guide is for end-users of the Calculator application; they could be anyone who needs to perform simple or complex mathematical calculations.
+
 #### Overview
 
 The purpose of this guide is to introduce the user to **Calculator's** user interface and offer instructions for using the program's basic features.
