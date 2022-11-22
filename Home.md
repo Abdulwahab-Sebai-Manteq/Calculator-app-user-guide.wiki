@@ -2,41 +2,41 @@
 
 ## Contents
 
-[Introduction](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#1-introduction)
-> [Overview](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#overview)
+[Introduction](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#introduction)
+> [Overview](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#overview)
 
-> [What is Calculator?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#what-is-calculator)
+> [What is Calculator?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#what-is-calculator)
 
-> [Why is Calculator so useful?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#why-is-calculator-so-useful)
+> [Why is Calculator so useful?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#why-is-calculator-so-useful)
 
-> [What Calculator can do?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#what-calculator-can-do)
+> [What Calculator can do?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#what-calculator-can-do)
 
-[User interface](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#2-user-interface)
+[User interface](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#user-interface)
 
-[Navigation menu](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#3-navigation-menu)
-> [How to open the navigation menu?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-open-the-navigation-menu)
+[Navigation menu](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#navigation-menu)
+> [How to open the navigation menu?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-open-the-navigation-menu)
 
-[History menu](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#4-history-menu)
-> [How to open the History menu?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-open-the-history-menu)
+[History menu](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#history-menu)
+> [How to open the History menu?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-open-the-history-menu)
 
-[Keep on top feature](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#5-keep-on-top-feature)
-> [Why is Keep on top feature so handy and useful?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#why-is-keep-on-top-feature-so-handy-and-useful)
+[Keep on top feature](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#keep-on-top-feature)
+> [Why is Keep on top feature so handy and useful?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#why-is-keep-on-top-feature-so-handy-and-useful)
 
-> [How to enable or disable Keep on top feature?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-enable-or-disable-keep-on-top-feature)
+> [How to enable or disable Keep on top feature?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-enable-or-disable-keep-on-top-feature)
 
-[Store, change & recall numbers](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#6-store-change--recall-numbers)
-> [How to store a number?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-store-a-number)
+[Store, change & recall numbers](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#store-change--recall-numbers)
+> [How to store a number?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-store-a-number)
 
-> [How to add to or subtract from a previously saved number?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-add-to-or-subtract-from-a-previously-saved-number)
+> [How to add to or subtract from a previously saved number?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-add-to-or-subtract-from-a-previously-saved-number)
 
-> [How can I display the stored number with any changes?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-can-i-display-the-stored-number-with-any-changes)
+> [How can I display the stored number with any changes?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-can-i-display-the-stored-number-with-any-changes)
 
-[Do advanced math](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#7-do-advanced-math)
-> [What is the Scientific mode used for?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#what-is-the-scientific-mode-used-for)
+[Do advanced math](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#do-advanced-math)
+> [What is the Scientific mode used for?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#what-is-the-scientific-mode-used-for)
 
-> [How to use the Scientific mode?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-use-the-scientific-mode)
+> [How to use the Scientific mode?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-use-the-scientific-mode)
 
-[Appendix: Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#8-appendix-symbols-table)
+[Appendix: Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#appendix-symbols-table)
 
 ## Introduction
 
@@ -138,12 +138,12 @@ The **Scientific** mode is generally used for more advanced mathematical funct
 
 #### How to use the **Scientific** mode?
 
-To use the **Scientific** mode, open the [Navigation menu](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#how-to-open-the-navigation-menu), and from the **Calculator** list select **Scientific**.
+To use the **Scientific** mode, open the [Navigation menu](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-open-the-navigation-menu), and from the **Calculator** list select **Scientific**.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="do-advanced-math-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/6.png" alt="do-advanced-math-image-2" width="200" height="300">
 
-_**NOTE:**_ “To learn more about mathematical symbols and functions in the **Calculator**, check [Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/wiki#8-appendix-symbols-table) section below.”
+_**NOTE:**_ “To learn more about mathematical symbols and functions in the **Calculator**, check [Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#appendix-symbols-table) section below.”
 
 ## Appendix: Symbols table
 
