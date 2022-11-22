@@ -126,7 +126,7 @@ To display the most recently stored number, click the **MR** button.
 
 ## Do advanced math
 
-For more advanced mathematical operations, the **calculator** comes with a **Scientific**mode.
+For more advanced mathematical operations, the **calculator** comes with a **Scientific** mode.
 
 #### What is the **Scientific** mode used for?
 
