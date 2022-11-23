@@ -145,7 +145,7 @@ To use the **Scientific** mode, open the [Navigation menu](https://github.com/Ab
 
 _**NOTE:**_ “To learn more about mathematical symbols and functions in the **Calculator**, check [Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#appendix-symbols-table) section below.”
 
-## Appendix: Symbols table
+## Appendix: Symbols Table
 
 This table displays a list of basic mathematical symbols and functions with brief descriptions.
 
