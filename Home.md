@@ -36,7 +36,7 @@
 
 > [How to use the Scientific mode?](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#how-to-use-the-scientific-mode)
 
-[Appendix: Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#appendix-symbols-table)
+[Appendix: Symbols Table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#appendix-symbols-table)
 
 ## Introduction
 
@@ -143,7 +143,7 @@ To use the **Scientific** mode, open the [Navigation menu](https://github.com/Ab
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/2.png" alt="do-advanced-math-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/6.png" alt="do-advanced-math-image-2" width="200" height="300">
 
-_**NOTE:**_ “To learn more about mathematical symbols and functions in the **Calculator**, check [Symbols table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#appendix-symbols-table) section below.”
+_**NOTE:**_ “To learn more about mathematical symbols and functions in the **Calculator**, check the [Symbols Table](https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-guide/wiki#appendix-symbols-table) section below.”
 
 ## Appendix: Symbols Table
 
