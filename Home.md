@@ -100,7 +100,7 @@ Because this feature will help you to put the **Calculator** always on top of ot
 
 #### How to enable or disable Keep on top feature?
 
-To enable **Keep on top** feature in **Standard** mode click the **keep on top** button, for disable **Keep on top** feature Click the **Back to full view** button to get back to the normal view.
+To enable the **Keep on top** feature in **Standard** mode click the **keep on top** button, to disable this feature Click the **Back to full view** button to get back to the normal view.
 
 **_NOTE:_** “This feature works only in **Standard** mode”
 
