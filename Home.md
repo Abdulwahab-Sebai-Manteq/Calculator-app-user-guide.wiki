@@ -85,7 +85,7 @@ It contains all your previous calculations and entries, clicking on one of them 
 
 #### How to open the History menu?
 
-To open the History menu, in the upper right corner of the home screen, click the **History** button, you will get a list of all your previous equations and results; scroll down to see the full history of your prior calculation.
+To open the History menu, in the top right corner of the home screen, click the **History** button, you will get a list of all your previous equations and results; scroll down to see the full history of your prior calculation.
 
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/4.png" alt="history-menu-image-1" width="200" height="300" align="left">
 <img src="https://github.com/Abdulwahab-Sebai-Manteq/Calculator-app-user-manual/blob/main/3.png" alt="history-menu-image-2" width="200" height="300">
